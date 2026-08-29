@@ -1,0 +1,17 @@
+{
+  "source": "world_bank",
+  "catalog_total": 29511,
+  "attempted": 150,
+  "captured_ok": 5,
+  "captured_empty": 145,
+  "errors": 0,
+  "total_observations": 5556,
+  "missing": [],
+  "error_series": [],
+  "started": 1781296367.5215614,
+  "finished": 1781296372.9813046,
+  "notes": {
+    "validation_slice": "attempted 150 of 29511 catalog series (--limit 150)"
+  },
+  "coverage_pct": 0.51
+}

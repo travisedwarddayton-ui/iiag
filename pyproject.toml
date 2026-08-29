@@ -1,0 +1,24 @@
+[project]
+name = "iiag-clawbot"
+version = "0.1.0"
+description = "LangGraph clawbot that systematically harvests all published data from iiag.online (Ibrahim Index of African Governance)"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2.0",
+    "httpx>=0.27",
+    "playwright==1.60.0",
+    "openpyxl>=3.1",
+    "pandas>=2.0",
+    "lxml>=5.0",
+    "tenacity>=8.2",
+]
+
+[project.scripts]
+iiag-clawbot = "iiag_clawbot.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/iiag_clawbot"]

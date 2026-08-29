@@ -1,0 +1,17 @@
+{
+  "source": "who_gho",
+  "catalog_total": 3059,
+  "attempted": 60,
+  "captured_ok": 21,
+  "captured_empty": 39,
+  "errors": 0,
+  "total_observations": 14825,
+  "missing": [],
+  "error_series": [],
+  "started": 1781296785.9274292,
+  "finished": 1781296789.1702385,
+  "notes": {
+    "validation_slice": "attempted 60 of 3059 catalog series (--limit 60)"
+  },
+  "coverage_pct": 1.96
+}

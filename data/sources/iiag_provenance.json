@@ -1,0 +1,969 @@
+{
+  "African Development Bank": {
+    "acronym": [
+      "AfDB"
+    ],
+    "n_indicators": 10,
+    "sample_indicators": [
+      "Budgetary & Financial Management",
+      "Business Regulatory Environment",
+      "Efficiency of Revenue Mobilisation",
+      "Environmental Policies & Regulations",
+      "Equity of Public Resource Use"
+    ],
+    "publications": [
+      "AfDB Country Policy and Institutional Assessment (CPIA)",
+      "Africa Infrastructure Development Index"
+    ],
+    "links": [
+      "https://cpia.afdb.org/documents/public/cpia2015-questionnaire-en.pdf",
+      "https://cpia.afdb.org/documents/public/cpia2018-questionnaire-en.pdf",
+      "https://www.afdb.org/en/documents/economic-brief-africa-infrastructure-development-index-aidi-2020-july-2020"
+    ]
+  },
+  "African Development Bank & African Union Commission": {
+    "acronym": [
+      "AfDB&AUC"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Regional Travel Integration"
+    ],
+    "publications": [
+      "Africa Visa Openness Index (AVOI)"
+    ],
+    "links": [
+      "https://www.visaopenness.org/methodology/"
+    ]
+  },
+  "African Institute for Development Policy": {
+    "acronym": [
+      "AFIDEP"
+    ],
+    "n_indicators": 40,
+    "sample_indicators": [
+      "Absence of Barriers to Non-Governmental Organisations (NGOs)",
+      "Absence of Media Censorship",
+      "Absence of Online Censorship",
+      "Absence of Persecution of Non-Governmental Organisations (NGOs)",
+      "Absence of Political Interference in the Civil Service"
+    ],
+    "publications": [
+      "Africa Integrity Indicators"
+    ],
+    "links": [
+      "https://www.africaintegrityindicators.org/methodology"
+    ]
+  },
+  "Afrobarometer": {
+    "acronym": [
+      "AFR"
+    ],
+    "n_indicators": 38,
+    "sample_indicators": [
+      "Absence of Cooking Fuel Deprivation",
+      "Absence of Fear of Crime",
+      "Absence of Food Deprivation",
+      "Absence of Water Deprivation",
+      "Perceived Accountability of Public Officials"
+    ],
+    "publications": [
+      "Afrobarometer Surveys"
+    ],
+    "links": [
+      "https://afrobarometer.org/surveys-and-methods"
+    ]
+  },
+  "Armed Conflict Location & Event Data Project": {
+    "acronym": [
+      "ACLED"
+    ],
+    "n_indicators": 4,
+    "sample_indicators": [
+      "Absence of Government Violence against Civilians",
+      "Absence of Non-State Actor Violence against Civilians",
+      "Absence of Violent Events in Non-State Conflict",
+      "Absence of Violent Events in State-Based Conflict"
+    ],
+    "publications": [
+      "Armed Conflict Location & Event Dataset"
+    ],
+    "links": [
+      "https://acleddata.com/resources/general-guides/",
+      "https://acleddata.com/resources/methodology/"
+    ]
+  },
+  "Bertelsmann Stiftung": {
+    "acronym": [
+      "BS"
+    ],
+    "n_indicators": 11,
+    "sample_indicators": [
+      "Absence of Socioeconomic Barriers",
+      "Anti-Corruption Policy",
+      "Competition Policy",
+      "Cooperative Associations & Interest Groups",
+      "Education Policy"
+    ],
+    "publications": [
+      "Bertelsmann Transformation Index"
+    ],
+    "links": [
+      "https://www.bti-project.org/en/methodology.html"
+    ]
+  },
+  "Cable": {
+    "acronym": [
+      "Cable"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Cost of Broadband Internet"
+    ],
+    "publications": [
+      "Global Broadband Pricing League Table"
+    ],
+    "links": [
+      "https://www.cable.co.uk/broadband/pricing/worldwide-comparison/"
+    ]
+  },
+  "Centre for Affordable Housing Finance in Africa": {
+    "acronym": [
+      "CAHF"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Affordable Urban Housing"
+    ],
+    "publications": [
+      "Housing Finance in Africa Yearbook"
+    ],
+    "links": [
+      "https://housingfinanceafrica.org/resources/yearbook/"
+    ]
+  },
+  "Department of Peace and Conflict Research Uppsala University": {
+    "acronym": [
+      "UCDP"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Absence of Non-State Armed Conflict"
+    ],
+    "publications": [
+      "Uppsala Conflict Data Program"
+    ],
+    "links": [
+      "https://ucdp.uu.se/downloads/nsos/ucdp-nonstate-221.pdf"
+    ]
+  },
+  "Digital Society Project & Varieties of Democracy Institute": {
+    "acronym": [
+      "DSP&V-DEM"
+    ],
+    "n_indicators": 2,
+    "sample_indicators": [
+      "Internet Users' Privacy Protection",
+      "Unrestricted Access to Internet Content"
+    ],
+    "publications": [
+      "Digital Society Survey",
+      "Varieties of Democracy Project"
+    ],
+    "links": [
+      "https://digitalsocietyproject.org/wp-content/uploads/2024/03/DSP-Codebook-v6.pdf"
+    ]
+  },
+  "ENACT Africa": {
+    "acronym": [
+      "ENACT"
+    ],
+    "n_indicators": 5,
+    "sample_indicators": [
+      "Absence of Criminal Actors",
+      "Absence of Criminal Markets",
+      "Absence of Human Trafficking",
+      "Absence of Illegal Exploitation of Fauna",
+      "Absence of Illegal Exploitation of Flora"
+    ],
+    "publications": [
+      "Africa Organised Crime Index"
+    ],
+    "links": [
+      "https://ocindex.net/assets/downloads/english/ocindex_methodology.pdf"
+    ]
+  },
+  "Food and Agriculture Organization of the United Nations": {
+    "acronym": [
+      "FAO"
+    ],
+    "n_indicators": 6,
+    "sample_indicators": [
+      "Absence of Moderate or Severe Food Insecurity",
+      "Absence of Undernourishment",
+      "Dietary Food Supply",
+      "Diversification of Agriculture",
+      "Food Supply Stability"
+    ],
+    "publications": [
+      "Crops and livestock products",
+      "FAOSTAT",
+      "Land use indicators",
+      "Suite of Food Security Indicators"
+    ],
+    "links": [
+      "http://www.fao.org/faostat/en/#data/EL/metadata",
+      "https://www.fao.org/faostat/en/#data/FS/metadata",
+      "https://www.fao.org/faostat/en/#data/QCL/metadata"
+    ]
+  },
+  "Freedom House": {
+    "acronym": [
+      "FH"
+    ],
+    "n_indicators": 7,
+    "sample_indicators": [
+      "Determination of Policies by Elected Representatives",
+      "Equal Political Rights & Opportunities",
+      "Equal Treatment before the Law",
+      "Freedom of Assembly",
+      "Freedom of Religion"
+    ],
+    "publications": [
+      "Freedom in the World"
+    ],
+    "links": [
+      "https://freedomhouse.org/reports/freedom-world/freedom-world-research-methodology"
+    ]
+  },
+  "Fund for Peace": {
+    "acronym": [
+      "FFP"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Inclusive Economy"
+    ],
+    "publications": [
+      "Fragile States Index"
+    ],
+    "links": [
+      "https://fragilestatesindex.org/methodology/"
+    ]
+  },
+  "Ghana Center for Democratic Development": {
+    "acronym": [
+      "CDD-Ghana"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Free & Fair Executive Elections"
+    ],
+    "publications": [
+      "African Electoral Index: 2000-2023"
+    ],
+    "links": [
+      "https://mo-s3.ibrahim.foundation/u/2018/10/28221135/2018-African-Electoral-Index-CDD-Ghana.pdf"
+    ]
+  },
+  "Health Effects Institute & Institute for Health Metrics and Evaluation": {
+    "acronym": [
+      "HEI&IHME"
+    ],
+    "n_indicators": 2,
+    "sample_indicators": [
+      "Absence of Air Pollution",
+      "Absence of Household Air Pollution"
+    ],
+    "publications": [
+      "State of Global Air"
+    ],
+    "links": [
+      "https://www.stateofglobalair.org/sites/default/files/documents/2020-10/soga-2020-report-10-26_0.pdf"
+    ]
+  },
+  "IIAG Calculation": {
+    "acronym": [
+      "AfDB/AfDB&AUC/UNCTAD",
+      "ENACT/WHO"
+    ],
+    "n_indicators": 2,
+    "sample_indicators": [
+      "Absence of Crime",
+      "Regional Integration"
+    ],
+    "publications": [],
+    "links": []
+  },
+  "IIAG calculation": {
+    "acronym": [
+      "-",
+      "ACLED/PTS",
+      "ACLED/UCDP",
+      "AFIDEP",
+      "AFIDEP/BS",
+      "AFIDEP/BS/FH",
+      "AFIDEP/CDD-Ghana/V-DEM",
+      "AFIDEP/DSP&V-DEM/V-DEM",
+      "AFIDEP/FH",
+      "AFIDEP/IBP/WJP",
+      "AFIDEP/IPU/V-DEM",
+      "AFIDEP/ITUC/WEF",
+      "AFIDEP/ODW/V-DEM/WB",
+      "AFIDEP/RSF",
+      "AFIDEP/RSF/V-DEM",
+      "AFIDEP/UNDESA/WJP",
+      "AFIDEP/V-DEM",
+      "AFIDEP/WEF/WJP",
+      "AFIDEP/WJP",
+      "AFR",
+      "AfDB/AFIDEP/V-DEM/WB",
+      "AfDB/BS/WB",
+      "AfDB/FFP/WB/WID.World",
+      "AfDB/UNU-WIDER/WB",
+      "AfDB/WB",
+      "AfDB/WEF",
+      "BS/V-DEM",
+      "BS/V-DEM/WJP",
+      "BS/WB/WEF",
+      "CAHF/UN-Habitat",
+      "CDD-Ghana/V-DEM",
+      "ENACT",
+      "ENACT/V-DEM",
+      "ENACT/WB/Yale&Columbia",
+      "FAO",
+      "FAO/WB/WRI",
+      "FH/IPU/V-DEM",
+      "FH/V-DEM",
+      "FH/V-DEM/WJP",
+      "FH/WJP",
+      "HEI&IHME",
+      "IDMC/UNHCR",
+      "IFAD",
+      "IHME",
+      "ILO/WB",
+      "IMF/WB",
+      "IPU/V-DEM",
+      "ITU",
+      "ITU/Cable/WB",
+      "ODW",
+      "OEC/UNCTAD",
+      "RSF",
+      "RSF/V-DEM",
+      "UN IGME/UN MMEIG/UNDESA/UNICEF&WHO&WB",
+      "UNAIDS",
+      "UNAIDS/WHO",
+      "UNCTAD/UPU",
+      "UNESCO",
+      "V-DEM",
+      "V-DEM/UNESCO",
+      "V-DEM/WB",
+      "V-DEM/WEF",
+      "V-DEM/WEF/WJP",
+      "V-DEM/WHO",
+      "V-DEM/WJP",
+      "WB/WEF",
+      "WB/WHO",
+      "WB/WRI",
+      "WEF/WJP",
+      "WHO",
+      "WHO&UNICEF",
+      "WJP"
+    ],
+    "n_indicators": 168,
+    "sample_indicators": [
+      "ACCOUNTABILITY & TRANSPARENCY",
+      "ANTI-CORRUPTION",
+      "Absence of Armed Conflict",
+      "Absence of Corruption in State Institutions",
+      "Absence of Corruption in the Private Sector"
+    ],
+    "publications": [],
+    "links": [
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/-average-of-13-international-health-regulations-core-capacity-scores-spar-version"
+    ]
+  },
+  "Institute for Health Metrics and Evaluation": {
+    "acronym": [
+      "IHME"
+    ],
+    "n_indicators": 2,
+    "sample_indicators": [
+      "Absence of Deaths Due to Non-Communicable Diseases (NCDs)",
+      "Absence of Metabolic Risks"
+    ],
+    "publications": [
+      "Global Burden of Disease"
+    ],
+    "links": []
+  },
+  "Inter-Parliamentary Union": {
+    "acronym": [
+      "IPU"
+    ],
+    "n_indicators": 3,
+    "sample_indicators": [
+      "Representation of Women in Parliament",
+      "Representation of Women in the Executive",
+      "Representation of Youth in Parliament"
+    ],
+    "publications": [
+      "Parline: Global data on national parliaments",
+      "Women in Politics"
+    ],
+    "links": [
+      "https://data.ipu.org/age-brackets/",
+      "https://data.ipu.org/women-ranking/?date_month=1&date_year=2024, http://archive.ipu.org/wmn-e/classif-arc.htm",
+      "https://www.ipu.org/women-in-politics-2021"
+    ]
+  },
+  "Internal Displacement Monitoring Centre": {
+    "acronym": [
+      "IDMC"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Absence of Internally Displaced Persons (IDPs)"
+    ],
+    "publications": [
+      "Global Internal Displacement Database (GIDD)"
+    ],
+    "links": [
+      "https://www.internal-displacement.org/monitoring-tools/"
+    ]
+  },
+  "International Budget Partnership": {
+    "acronym": [
+      "IBP"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Budget Transparency"
+    ],
+    "publications": [
+      "Open Budget Index"
+    ],
+    "links": [
+      "https://internationalbudget.org/wp-content/uploads/2021-01-14-2021-OBS-Guide-and-Questionnaire_Final-ENGLISH.pdf"
+    ]
+  },
+  "International Fund for Agricultural Development": {
+    "acronym": [
+      "IFAD"
+    ],
+    "n_indicators": 9,
+    "sample_indicators": [
+      "Agricultural Extension Services",
+      "Framework for Rural Development",
+      "Freedom of Rural Organisations",
+      "Investment Climate for Rural Businesses",
+      "Representation & Influence of Rural Organisations"
+    ],
+    "publications": [
+      "Rural Sector Performance Assessment (RSPA)"
+    ],
+    "links": [
+      "https://www.ifad.org/documents/38714170/41133079/Annex_A.pdf/9e33d7c7-306d-2445-aa44-86555eaaf5f5"
+    ]
+  },
+  "International Labour Organization": {
+    "acronym": [
+      "ILO"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Absence of Working Poverty"
+    ],
+    "publications": [
+      "ILOSTAT"
+    ],
+    "links": [
+      "https://www.ilo.org/shinyapps/bulkexplorer13/"
+    ]
+  },
+  "International Monetary Fund": {
+    "acronym": [
+      "IMF"
+    ],
+    "n_indicators": 2,
+    "sample_indicators": [
+      "Access to Banks",
+      "Access to Financial Products"
+    ],
+    "publications": [
+      "Financial Development Index Database"
+    ],
+    "links": [
+      "https://www.imf.org/external/pubs/ft/wp/2016/wp1605.pdf"
+    ]
+  },
+  "International Telecommunication Union": {
+    "acronym": [
+      "ITU"
+    ],
+    "n_indicators": 6,
+    "sample_indicators": [
+      "Access to Mobile Internet",
+      "Cost of Mobile Internet",
+      "Households with Computers",
+      "Households with Internet Access",
+      "Internet Bandwidth Usage"
+    ],
+    "publications": [
+      "ITU DataHub"
+    ],
+    "links": [
+      "https://datahub.itu.int/indicators/"
+    ]
+  },
+  "International Trade Union Confederation": {
+    "acronym": [
+      "ITUC"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Fundamental Rights at Work"
+    ],
+    "publications": [
+      "ITUC Global Rights Index"
+    ],
+    "links": [
+      "https://www.ituc-csi.org/the-global-rights-index-explained#:~:text=The%20methodology%20is%20grounded%20in,rights%20by%20indicating%20relevant%20details."
+    ]
+  },
+  "Joint United Nations Programme on HIV/AIDS": {
+    "acronym": [
+      "UNAIDS"
+    ],
+    "n_indicators": 2,
+    "sample_indicators": [
+      "Provision of Antiretroviral Treatment (ART)",
+      "Provision of Antiretroviral Treatment (ART) for Pregnant Women"
+    ],
+    "publications": [
+      "AIDSinfo"
+    ],
+    "links": [
+      "https://aidsinfo.unaids.org/"
+    ]
+  },
+  "Observatory for Economic Complexity": {
+    "acronym": [
+      "OEC"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Economic Complexity"
+    ],
+    "publications": [
+      "Economic Complexity Index"
+    ],
+    "links": [
+      "https://oec.world/en/resources/methods"
+    ]
+  },
+  "Open Data Watch": {
+    "acronym": [
+      "ODW"
+    ],
+    "n_indicators": 2,
+    "sample_indicators": [
+      "Statistical Data Coverage",
+      "Statistical Data Openness"
+    ],
+    "publications": [
+      "Open Data Inventory"
+    ],
+    "links": [
+      "https://docs.google.com/document/d/1q1h0_z0TUGayO-qN9o3ablmo_qVdSGgPgU_Ptq5xrdU/edit#heading=h.autagm1dag62"
+    ]
+  },
+  "Reporters sans frontières": {
+    "acronym": [
+      "RSF"
+    ],
+    "n_indicators": 5,
+    "sample_indicators": [
+      "Economic Context",
+      "Legal Framework",
+      "Political Context",
+      "Safety",
+      "Sociocultural Context"
+    ],
+    "publications": [
+      "World Press Freedom Index"
+    ],
+    "links": [
+      "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2024?year=2024&data_type=general"
+    ]
+  },
+  "The Political Terror Scale": {
+    "acronym": [
+      "PTS"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Absence of Political Violence"
+    ],
+    "publications": [
+      "The Political Terror Scale"
+    ],
+    "links": [
+      "http://www.politicalterrorscale.org/Data/Documentation.html"
+    ]
+  },
+  "United Nations Children's Fund & World Health Organization & World Bank": {
+    "acronym": [
+      "UNICEF&WHO&WB"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Absence of Child Stunting"
+    ],
+    "publications": [
+      "Joint Child Malnutrition Estimates (JME)"
+    ],
+    "links": [
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-jme-country-children-aged-5-years-stunted-(-height-for-age--2-sd)"
+    ]
+  },
+  "United Nations Conference on Trade and Development": {
+    "acronym": [
+      "UNCTAD"
+    ],
+    "n_indicators": 3,
+    "sample_indicators": [
+      "Diversification of Exports",
+      "Regional Trade Integration",
+      "Seaport Services"
+    ],
+    "publications": [
+      "Liner shipping connectivity index, quarterly",
+      "Merchandise trade matrix, annual",
+      "Merchandise: Product concentration and diversification indices of exports and imports, annual",
+      "UNCTADstat"
+    ],
+    "links": [
+      "https://unctadstat.unctad.org/datacentre/dataviewer/metadata/dimension/US.LSCI/indicator",
+      "https://unctadstat.unctad.org/datacentre/reportInfo/US.ConcentDiversIndices",
+      "https://unctadstat.unctad.org/datacentre/reportInfo/US.TradeMatrix"
+    ]
+  },
+  "United Nations Department of Economic and Social Affairs": {
+    "acronym": [
+      "UNDESA"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Government Provision of Online Services"
+    ],
+    "publications": [
+      "E-Government Development Index"
+    ],
+    "links": [
+      "https://publicadministration.un.org/egovkb/en-us/About/Overview/-E-Government-Development-Index"
+    ]
+  },
+  "United Nations Department of Economic and Social Affairs Population Division": {
+    "acronym": [
+      "UNDESA"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Women's Access to Modern Contraceptives"
+    ],
+    "publications": [
+      "Family Planning Indicators"
+    ],
+    "links": [
+      "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2021_wcu_fp-indicators_documentation.pdf"
+    ]
+  },
+  "United Nations Educational, Scientific and Cultural Organization": {
+    "acronym": [
+      "UNESCO"
+    ],
+    "n_indicators": 11,
+    "sample_indicators": [
+      "Completion of Lower Secondary Education",
+      "Completion of Primary Education",
+      "Completion of Upper Secondary Education",
+      "Enrolment in Primary Education",
+      "Enrolment in Secondary Education"
+    ],
+    "publications": [
+      "UNESCO Institute for Statistics (UIS.stat)"
+    ],
+    "links": [
+      "http://uis.unesco.org/en/glossary-term/parity-indices-femalemale-ruralurban-bottomtop-wealth-quintiles-and-others-such",
+      "https://tcg.uis.unesco.org/wp-content/uploads/sites/4/2021/09/Metadata-4.1.2.pdf",
+      "https://tcg.uis.unesco.org/wp-content/uploads/sites/4/2021/09/Metadata-4.2.4.pdf",
+      "https://tcg.uis.unesco.org/wp-content/uploads/sites/4/2021/09/Metadata-4.3.2.pdf",
+      "https://tcg.uis.unesco.org/wp-content/uploads/sites/4/2021/09/Metadata-4.c.3.pdf",
+      "https://tcg.uis.unesco.org/wp-content/uploads/sites/4/2021/09/Metadata-4.c.4.pdf"
+    ]
+  },
+  "United Nations High Commissioner for Refugees": {
+    "acronym": [
+      "UNHCR"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Absence of Refugees"
+    ],
+    "publications": [
+      "UNHCR’s Refugee Population Statistics Database"
+    ],
+    "links": [
+      "https://www.unhcr.org/refugee-statistics/methodology/"
+    ]
+  },
+  "United Nations Human Settlements Programme & United Nations Department of Economic and Social Affairs": {
+    "acronym": [
+      "UN-Habitat"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Absence of Slum Households"
+    ],
+    "publications": [
+      "Urban Indicators Database"
+    ],
+    "links": [
+      "https://data.unhabitat.org/pages/housing-slums-and-informal-settlements"
+    ]
+  },
+  "United Nations Inter-agency Group for Child Mortality Estimation": {
+    "acronym": [
+      "UN IGME"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Control of Child Mortality"
+    ],
+    "publications": [
+      "Child Mortality Estimates"
+    ],
+    "links": [
+      "https://childmortality.org/methods"
+    ]
+  },
+  "United Nations Maternal Mortality Estimation Inter-agency Group": {
+    "acronym": [
+      "UN MMEIG"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Control of Maternal Mortality"
+    ],
+    "publications": [
+      "Trends in Maternal Mortality: 2000-2020"
+    ],
+    "links": [
+      "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/26"
+    ]
+  },
+  "United Nations University - World Institute for Development Economics Research": {
+    "acronym": [
+      "UNU-WIDER"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Taxation Capacity"
+    ],
+    "publications": [
+      "Government Revenue Dataset"
+    ],
+    "links": [
+      "https://www.wider.unu.edu/database/resources-grd"
+    ]
+  },
+  "Universal Postal Union": {
+    "acronym": [
+      "UPU"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Postal Development"
+    ],
+    "publications": [
+      "Integrated Index for Postal Development (2IPD)"
+    ],
+    "links": [
+      "https://www.upu.int/en/Universal-Postal-Union/Activities/Research-Publications/Integrated-Index-for-Postal-Development#:~:text=The%20UPU's%20Integrated%20Index%20for,168%20countries%20covered%20in%202021."
+    ]
+  },
+  "Varieties of Democracy Institute": {
+    "acronym": [
+      "V-DEM"
+    ],
+    "n_indicators": 60,
+    "sample_indicators": [
+      "Absence of Arrests for Political Content Online",
+      "Absence of Bribery in the Executive",
+      "Absence of Bribery or Corrupt Exchanges in the Public Sector",
+      "Absence of Civil Society Repression",
+      "Absence of Corruption in the Judiciary"
+    ],
+    "publications": [
+      "Varieties of Democracy Project"
+    ],
+    "links": [
+      "https://www.v-dem.net/documents/39/v-dem_methodology_v14.pdf"
+    ]
+  },
+  "WID.World": {
+    "acronym": [
+      "WID.World"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Income Equality"
+    ],
+    "publications": [
+      "World Inequality Database"
+    ],
+    "links": [
+      "https://wid.world/methodology/"
+    ]
+  },
+  "World Bank": {
+    "acronym": [
+      "WB"
+    ],
+    "n_indicators": 20,
+    "sample_indicators": [
+      "Absence of Corruption in Business",
+      "Absence of Forest Depletion",
+      "Absence of Vulnerable Employment",
+      "Access to Electricity",
+      "Access to Financial Institution Accounts"
+    ],
+    "publications": [
+      "Global Findex Database",
+      "HIS Markit Country Risk Service (WMO)",
+      "Human Capital Index",
+      "Statistical Capacity Indicators",
+      "WB Country Policy and Institutional Assessment (CPIA)",
+      "Women, Business and the Law"
+    ],
+    "links": [
+      "http://datatopics.worldbank.org/world-development-indicators/sources-and-methods.html",
+      "https://databank.worldbank.org/source/human-capital-index",
+      "https://datatopics.worldbank.org/statisticalcapacity/SCIdashboard.aspx",
+      "https://datatopics.worldbank.org/world-development-indicators/sources-and-methods.html",
+      "https://openknowledge.worldbank.org/bitstream/handle/10986/34325/WB_CPIA_Report_Aug2020.pdf",
+      "https://thedocs.worldbank.org/en/doc/fe026d04da1eb78f5ce8bb5e1529d60b-0430062023/original/Findex2021-22-Methodology.pdf"
+    ]
+  },
+  "World Economic Forum": {
+    "acronym": [
+      "WEF"
+    ],
+    "n_indicators": 8,
+    "sample_indicators": [
+      "Absence of Diversion of Public Funds",
+      "Absence of Irregular Payments & Bribes by Firms",
+      "Air Infrastructure",
+      "Cooperation in Labour-Employer Relations",
+      "Education Alignment with Market Needs"
+    ],
+    "publications": [
+      "Executive Opinion Survey"
+    ],
+    "links": [
+      "http://www3.weforum.org/docs/WEF_GCR_2019_Appendix_B.pdf"
+    ]
+  },
+  "World Health Organization": {
+    "acronym": [
+      "WHO"
+    ],
+    "n_indicators": 11,
+    "sample_indicators": [
+      "Absence of Homicides",
+      "Absence of Malaria",
+      "Absence of Tuberculosis",
+      "Access to Clean Cooking",
+      "Health Emergency Management"
+    ],
+    "publications": [
+      "Global Health Observatory"
+    ],
+    "links": [
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/deaths-due-to-tuberculosis-among-hiv-negative-people-(per-100-000-population)",
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/diphtheria-tetanus-toxoid-and-pertussis-(dtp3)-immunization-coverage-among-1-year-olds-(-)",
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/estimated-number-of-malaria-deaths",
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/estimates-of-rates-of-homicides-per-100-000-population",
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-phe-primary-reliance-on-clean-fuels-and-technologies-proportion",
+      "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/hepatitis-b-(hepb3)-immunization-coverage-among-1-year-olds-(-)"
+    ]
+  },
+  "World Health Organization & United Nations Children's Fund": {
+    "acronym": [
+      "WHO&UNICEF"
+    ],
+    "n_indicators": 4,
+    "sample_indicators": [
+      "Absence of Open Defecation",
+      "Access to Basic Sanitation",
+      "Access to Drinking Water",
+      "Access to Handwashing Facilities"
+    ],
+    "publications": [
+      "Joint Monitoring Programme for Water Supply and Sanitation Database"
+    ],
+    "links": [
+      "https://washdata.org/monitoring/methods"
+    ]
+  },
+  "World Justice Project": {
+    "acronym": [
+      "WJP"
+    ],
+    "n_indicators": 25,
+    "sample_indicators": [
+      "Absence of Bribery in Administrative Processes",
+      "Absence of Bribery in the Police & Military",
+      "Absence of Corruption in Government Procurement",
+      "Absence of Corruption in the Judiciary",
+      "Absence of Corruption in the Legislature"
+    ],
+    "publications": [
+      "Rule of Law Index"
+    ],
+    "links": [
+      "https://worldjusticeproject.org/sites/default/files/documents/INDEX_2021_methodology.pdf"
+    ]
+  },
+  "World Resources Institute": {
+    "acronym": [
+      "WRI"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Control of Primary Forest Loss"
+    ],
+    "publications": [
+      "Global Forest Watch"
+    ],
+    "links": [
+      "https://www.globalforestwatch.org/dashboards/global?map=eyJkYXRhc2V0cyI6W3sib3BhY2l0eSI6MC43LCJ2aXNpYmlsaXR5Ijp0cnVlLCJkYXRhc2V0IjoiZmU4YjVmMDMtMGZmOS00YzE4LWJhMzktNzdkY2ZlNjk5MDhmIiwibGF5ZXJzIjpbIjQxMDg2NTU0LTVjYTUtNDU2Yy04MGRkLWY2YmVlNjFiYzQ1ZiJdfSx7ImRhdGFzZXQiOiIwYjAyMDhiNi1iNDI0LTRiNTctOTg0Zi1jYWRkZmEyNWJhMjIiLCJsYXllcnMiOlsiY2MzNTQzMmQtMzhkNy00YTAzLTg3MmUtM2E3MWEyZjU1NWZjIiwiYjQ1MzUwZTMtNWE3Ni00NGNkLWIwYTktNTAzOGEwZDhiZmFlIl0sImJvdW5kYXJ5Ijp0cnVlLCJvcGFjaXR5IjoxLCJ2aXNpYmlsaXR5Ijp0cnVlfSx7ImRhdGFzZXQiOiJiNTg0OTU0Yy0wZDhkLTQwYzYtODU5Yy1mM2ZkZjNjMmM1ZGYiLCJsYXllcnMiOlsiNDlhODBlNzAtZWM1Mi00ZWY4LWJjYzYtZmIyNzcxZDk1YjJjIl0sIm9wYWNpdHkiOjEsInZpc2liaWxpdHkiOnRydWUsInRpbWVsaW5lUGFyYW1zIjp7InN0YXJ0RGF0ZSI6IjIwMDItMDEtMDEiLCJlbmREYXRlIjoiMjAxOS0xMi0zMSIsInRyaW1FbmREYXRlIjoiMjAxOS0xMi0zMSJ9LCJwYXJhbXMiOnsidGhyZXNoIjozMCwidmlzaWJpbGl0eSI6dHJ1ZX19XSwiY2VudGVyIjp7ImxhdCI6MjcsImxuZyI6MTJ9LCJiZWFyaW5nIjowLCJwaXRjaCI6MCwiem9vbSI6Mn0%3D&modalMeta=widget_primary_forest_loss"
+    ]
+  },
+  "Yale Center for Environmental Law & Policy & Center for International Earth Science Information Network Earth Institute, Columbia University": {
+    "acronym": [
+      "Yale&Columbia"
+    ],
+    "n_indicators": 1,
+    "sample_indicators": [
+      "Terrestrial Biome Protection"
+    ],
+    "publications": [
+      "Environmental Performance Index"
+    ],
+    "links": [
+      "https://epi.yale.edu/downloads/2024-epi-report.pdf"
+    ]
+  }
+}

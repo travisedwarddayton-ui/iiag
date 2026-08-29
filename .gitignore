@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/extracted/
+data/api/
+data/clawbot.log
+data/manifest.json
+.env

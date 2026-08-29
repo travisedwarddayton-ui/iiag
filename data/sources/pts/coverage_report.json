@@ -1,0 +1,15 @@
+{
+  "source": "pts",
+  "catalog_total": 1,
+  "attempted": 1,
+  "captured_ok": 1,
+  "captured_empty": 0,
+  "errors": 0,
+  "total_observations": 10220,
+  "missing": [],
+  "error_series": [],
+  "started": 1781297229.9399433,
+  "finished": 1781297230.7754972,
+  "notes": {},
+  "coverage_pct": 100.0
+}
